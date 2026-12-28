@@ -1,0 +1,42 @@
+[PASS] [AC1] V01 brief.md 存在且 ≥800 字且含 R1-R3 与全部 F01~F14 | brief.md=1513 字 feats=14/14 缺=[]
+[PASS] [AC1] V02 data.json 6 行 × 12 月 + 5 档分级 | rows=6 months=12 grades=5 cells=72
+[PASS] [AC1] V03 rubric.md 24 条（Q-01..Q-24） | rows=24 first=Q-01 last=Q-24
+[PASS] [AC1] V04 参考成品 3 文件存在且非空 | index.html=1716B styles.css=1732B app.js=6866B
+[PASS] [AC1] V05 3 张线框 PNG 存在且 ≥5KB | wf_heat.png=23978B wf_stack.png=12046B wf_line.png=18558B
+[PASS] [AC1] V35 被校验的文本文件全部纯 LF（无 CRLF） | 含 CRLF 文件数=0 []
+PARTS 4/4 brief.md=1513 字 data.json=6 行 × 12 月 = 72 格 reference/index.html=1716B rubric.md=24 条
+[PASS] [AC2] V06 全新目录 http=200 并渲染出 72 个分级格 | http=200 cells=72 fresh_dir=yes
+[PASS] [AC2] V07 外网请求数 = 0 | requests=4 hosts=['127.0.0.1:53257'] external=0
+[PASS] [AC2] V08 console 报错数 = 0 | console_errors=0
+[PASS] [AC2] V09 375px 无横向滚动 | scrollWidth=375 <= 375
+[PASS] [AC2] V10 首屏可交互 ≤ 2000 ms | interactive_ms=187
+[PASS] [AC2] V11 F01 72 个格子的对象·月·数值与 data.json 逐格相等 | cells=72 match=72 first=[('煤炭', 1, 420)]
+[PASS] [AC2] V12 F02 每格填色与档位 = 按数值区间独立算出的结果 | cells=72 mismatched=0 []
+[PASS] [AC2] V13 F03 图例 5 项且每项含档位名与区间数字 | legend=['低 0~180', '中低 181~260', '中 261~340', '较高 341~420', '高 421~600']
+[PASS] [AC2] V14 F04 堆叠柱恰 12 根 × 6 段 = 72 段 | segments=72 months=12
+[PASS] [AC2] V15 F05 月均折线 12 个点且值等于可见对象当月均值 | points=12 means=[308.33, 285, 288.33] expect=[308.33, 285.0, 288.33]
+[PASS] [AC2] V16 F06 悬停格子出现提示含 对象·月·数值·档位 | tooltip=煤炭 · 1月 · 420 万吨 · 较高 hidden=False
+[PASS] [AC2] V17 F07 取消勾选 1 个对象后格子 72→60 且月均折线重算 | cells=60 means_first=[286, 266] expect_first=[286.0, 266.0]
+[PASS] [AC2] V17b F07 反向对照：勾回后格子回到 72 | cells=72
+[PASS] [AC2] V18 F08 排序：年均降序首行=最高、升序首行=最低 | desc_first=['矿石'] expect=矿石 asc_first=['粮食'] expect=粮食
+[PASS] [AC2] V19 F09 主题切到深色后 data-theme=dark 且背景色改变 | theme=dark bg_light=rgb(246, 248, 250) bg_dark=rgb(18, 22, 28)
+[PASS] [AC2] V20 F10 导出 CSV 表头为 对象 + 12 个月、行数 = 可见对象数 | header_cols=13 rows=7 hdr0=['对象', '1月']
+[PASS] [AC2] V21 每档格子数与按 data.json 区间独立统计一致 | dom={'较高': 12, '高': 16, '中': 16, '低': 8, '中低': 20} expect={'较高': 12, '高': 16, '中': 16, '低': 8, '中低': 20}
+[PASS] [AC2] V22 月度总量：页面堆叠段求和与独立求和逐月相等，最高柱同月 | max_month=8 total=2150 expect=2150
+[PASS] [AC2] V23 导出 CSV 每行与 data.json 逐字段相等 | rows=6 bad=[]
+[PASS] [AC2] V38 F11 柱段有过渡动画且 styles 里有 prefers-reduced-motion 关闭规则 | transition_duration=0.5s, 0.5s reduced_motion_rule=True
+[PASS] [AC2] V39 F13 三个控件都有 label 且可被 focus | controls=[['sortSel', True, True], ['themeSel', True, True], ['exportBtn', True, True]]
+[PASS] [AC3] V24 rubric 24 行 × 5 列可解析 | rows=24 cols=[5]
+[PASS] [AC3] V25 类型分布恰为 视觉6 / 功能12 / 定量6 | counts={'视觉': 6, '功能': 12, '定量': 6} expect={'视觉': 6, '功能': 12, '定量': 6}
+[PASS] [AC3] V26 阈值列全部非空 | empty=0
+[PASS] [AC3] V27 是否列只允许 是 或 否 | values=['是']
+[PASS] [AC3] V28 阈值列每条含数字 | no_digit=0
+[PASS] [AC3] V29 另一段正则独立重数恰为 24 条且与解析一致 | regex_rows=24 first=['Q-01'] last=['Q-24']
+[PASS] [AC3] V30 判定方法列全部非空 | empty=0
+[PASS] [AC4] V31 SOURCES.md 列全 4 个素材 | rel=['data.json', 'wireframes/wf_heat.png', 'wireframes/wf_line.png', 'wireframes/wf_stack.png']
+[PASS] [AC4] V32 每条素材含 训练 与 改写 两词 | 训练=5 改写=5
+[PASS] [AC4] V33 sha256 与盘上文件逐位一致 | checked=4 bad=[]
+[PASS] [AC4] V34 无外链 / 第三方素材 | links=2 external=0
+[PASS] [AC5] V36 metadata：code/scene/type/rubric_count=24 | code=02798 scene=info type=Visual Coding SVG 与动画 rubric_count=24
+[PASS] [AC5] V37 与相邻同场景单的关键词交集 = 0 | mine=6 inter={}
+SUMMARY 40/40 PASS | FAIL 0 | SKIP 0
