@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>港口货物吞吐量信息图</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <h1 id="title">港口货物吞吐量信息图</h1>
+  <p class="sub" id="subtitle">6 类货物 × 12 个月的吞吐量分级格、月度堆叠柱与月均折线（单位：万吨）</p>
+  <div class="controls">
+    <label>排序
+      <select id="sortSel">
+        <option value="default">默认</option>
+        <option value="avg_desc">年均从高到低</option>
+        <option value="avg_asc">年均从低到高</option>
+      </select>
+    </label>
+    <label>主题
+      <select id="themeSel">
+        <option value="light">浅色</option>
+        <option value="dark">深色</option>
+      </select>
+    </label>
+    <button id="exportBtn" type="button">导出 CSV</button>
+  </div>
+  <div id="filters"></div>
+  <section class="card" id="heat-card">
+    <h2>分级格（6 行 × 12 月）</h2>
+    <svg id="svgHeat" viewBox="0 0 760 340" role="img" aria-label="分级格"></svg>
+    <div id="legend"></div>
+  </section>
+  <section class="card" id="stack-card">
+    <h2>月度堆叠柱</h2>
+    <svg id="svgStack" viewBox="0 0 760 320" role="img" aria-label="月度堆叠柱"></svg>
+  </section>
+  <section class="card" id="line-card">
+    <h2>月均折线</h2>
+    <svg id="svgLine" viewBox="0 0 760 160" role="img" aria-label="月均折线"></svg>
+  </section>
+  <section class="card">
+    <h2>导出结果</h2>
+    <pre id="csvOut"></pre>
+  </section>
+</main>
+<div id="tooltip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+[CAUGHT ] M01 所有格子都按第一档着色 -> V12 必红 | reference/app.js | 3 条 FAIL: [FAIL] [AC2] V12 F02 每格填色与档位 = 按数值区间独立算出的结果 | cells=72 mismatched=64 [('420', '#d0ebff', '低', '较高'), ('380', '#d0ebff', 
+[CAUGHT ] M02 分级格每行只画 11 个月（66 格）-> V11 必红 | reference/app.js | 5 条 FAIL: [FAIL] [AC2] V06 全新目录 http=200 并渲染出 72 个分级格 | http=200 cells=66 fresh_dir=yes
+[CAUGHT ] M03 月均折线用了固定除数 12 而不是可见行数 -> V15 必红 | reference/app.js | 2 条 FAIL: [FAIL] [AC2] V15 F05 月均折线 12 个点且值等于可见对象当月均值 | points=12 means=[154.17, 142.5, 144.17] expect=[308.33, 285.0, 288.33]
+[CAUGHT ] M04 导出 CSV 表头少一列 -> V20 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V20 F10 导出 CSV 表头为 对象 + 12 个月、行数 = 可见对象数 | header_cols=12 rows=7 hdr0=['对象', '1月']
+[CAUGHT ] M05 年均降序写反 -> V18 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V18 F08 排序：年均降序首行=最高、升序首行=最低 | desc_first=['粮食'] expect=矿石 asc_first=['粮食'] expect=粮食
+[CAUGHT ] M06 取消勾选不生效 -> V17 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V17 F07 取消勾选 1 个对象后格子 72→60 且月均折线重算 | cells=72 means_first=[308.33, 285] expect_first=[286.0, 266.0]
+MUTATION 抓到 6/6（每条 [CAUGHT] = 故意改坏后 verify 正确地变红；看的是 MISSED 与 INVALID 是否为 0）
+CAUGHT 6 / MISSED 0 / INVALID 0

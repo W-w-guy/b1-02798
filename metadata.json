@@ -1,0 +1,19 @@
+{
+ "code": "02798",
+ "pid": "11809",
+ "scene": "info",
+ "scene_zh": "信息图",
+ "type": "Visual Coding SVG 与动画",
+ "difficulty": "expert",
+ "difficulty_zh": "专家",
+ "rubric_count": 24,
+ "features": 14,
+ "keywords": [
+  "港口吞吐量",
+  "货物分类",
+  "码头月度柱",
+  "货物吞吐折线",
+  "港口信息图",
+  "吞吐量分级"
+ ]
+}
